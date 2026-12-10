@@ -1,0 +1,6 @@
+{
+  "name": "Furry Harbor",
+  "description": "A cozy 3D coastal harbor game where you fish from the dock, befriend animal townsfolk, and decorate your yard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

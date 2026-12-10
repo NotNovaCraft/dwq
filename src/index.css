@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #bfe6ff;
+  --panel: rgba(255, 250, 240, 0.93);
+  --ink: #3a2b1f;
+  --acc: #e8802a;
+  --bar: #e4d5bf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --panel: rgba(32, 38, 54, 0.93);
+    --ink: #f2e9da;
+    --bar: #3a4258;
+  }
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #9fd8ff;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+}
+
+.harbor-panel {
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 12px;
+  padding: 8px 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.harbor-btn {
+  font: inherit;
+  margin: 4px 6px 0 0;
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--acc);
+  color: #fff;
+  cursor: pointer;
+}
+
+.harbor-btn:hover {
+  filter: brightness(1.06);
+}
